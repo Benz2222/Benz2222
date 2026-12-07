@@ -8,7 +8,7 @@ I care about clean architecture, authentication and security, automated testing,
 - 🔭 Currently building **DigitalVault**, a digital-legacy platform (ASP.NET Core · EF Core · PostgreSQL · SignalR)
 - 🌱 Learning: system design, microservices, Spring Boot
 - 💼 Open to **Fresher / Junior Backend Developer** roles
-- 📫 [tridung2202.work@gmail.com](mailto:tridung2202.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dung-nguyen-23b724437/)
+- 📫 [tridung2202.work@gmail.com](mailto:tridung2202.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyen-tri-dung-23b724437/)
 
 ## 🛠 Tech stack
 
