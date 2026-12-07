@@ -36,14 +36,17 @@ Owners store digital assets securely, allocate them to beneficiaries, and hand t
 
 `C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SignalR` `Docker` `GitHub Actions`
 
-### [PizzaApp](https://github.com/Benz2222/PizzaApp) — Pizza ordering system (microservices)
+### [FinPilot](https://github.com/Benz2222/FinPilot) — Cash-flow forecasting for online shops *(in development, backend developer)*
+Forecasts a shop's daily cash balance up to 56 days ahead so owners know whether buying stock today leaves enough money for salaries, rent and suppliers.
+- ASP.NET Core (.NET 10) API with a separate forecasting engine and what-if scenarios
+- ASP.NET Core Identity cookie auth, CSRF protection, per-shop data isolation, audit log
+- CSV/XLSX import with preview, validation, atomic batch commit and SHA-256 duplicate detection
+
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `Docker` `Render`
+
+### [PizzaApp](https://github.com/Benz2222/PizzaApp) — Pizza ordering system (microservices learning project)
 Six .NET 8 microservices (Auth, Category, Product, Cart, Order, Payment) behind a YARP API Gateway, with a Flutter mobile app and PayOS QR payment.
 - Database per service (MongoDB), RabbitMQ events (`OrderCreated`, `PaymentSucceeded`)
 - Payment behind an `IPaymentGateway` abstraction: switch between mock and PayOS with one environment variable
 
 `C#` `.NET 8` `YARP` `MongoDB` `RabbitMQ` `Docker` `Flutter`
-
-### [FinPilot](https://github.com/Benz2222/FinPilot) — Cash-flow forecasting for online shops
-Forecasts a shop's daily cash flow up to 56 days ahead so owners know whether a purchase today leaves enough money for salaries, rent and suppliers.
-
-`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `React` `TypeScript`
