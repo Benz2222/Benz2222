@@ -44,9 +44,3 @@ Forecasts a shop's daily cash balance up to 56 days ahead so owners know whether
 
 `C#` `ASP.NET Core` `EF Core` `PostgreSQL` `Docker` `Render`
 
-### [PizzaApp](https://github.com/Benz2222/PizzaApp) — Pizza ordering system (microservices learning project)
-Six .NET 8 microservices (Auth, Category, Product, Cart, Order, Payment) behind a YARP API Gateway, with a Flutter mobile app and PayOS QR payment.
-- Database per service (MongoDB), RabbitMQ events (`OrderCreated`, `PaymentSucceeded`)
-- Payment behind an `IPaymentGateway` abstraction: switch between mock and PayOS with one environment variable
-
-`C#` `.NET 8` `YARP` `MongoDB` `RabbitMQ` `Docker` `Flutter`
