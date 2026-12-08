@@ -1,4 +1,4 @@
-# Hi, I'm Dung 👋
+# Hi, I'm Dung
 
 **Backend Developer (Fresher)** · Software Engineering student at FPT University · Binh Duong, Vietnam
 
